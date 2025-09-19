@@ -1,1 +1,1 @@
-# pokedex-teste1
+# python-tec

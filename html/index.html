@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <header>
+    <h1>Pokédex</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Pokémons</a></li>
+        <li><a href="#">Tipos</a></li>
+        <li><a href="#">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="search">
+      <input type="text" id="pokemon-search" placeholder="Pesquise um Pokémon..." oninput="searchPokemon()">
+    </div>
+
+    <div id="pokemon-details">
+      <!-- Detalhes do Pokémon serão exibidos aqui -->
+    </div>
+  </main>
+
+  <footer>
+    <p>Pokédex criada com 💙</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
